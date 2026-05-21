@@ -4,7 +4,8 @@
 ================================================================================
 
 项目名称：超市销售数据分析与预测系统
-项目链接：https://gitee.com/goatkd35/supermarket-sales-analysis
+项目链接：https://ike8zrvqmujschbzdxsxw2.streamlit.app/
+代码仓库：https://gitee.com/goatkd35/supermarket-sales-analysis
 技术栈：Python / Pandas / Scikit-learn / Streamlit / Plotly / Matplotlib
 
 项目描述：
